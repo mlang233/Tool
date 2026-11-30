@@ -1,5 +1,5 @@
 # 规则名称: AI
-# 规则统计: 63
+# 规则统计: 64
 
 domain_set:
   - 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
@@ -57,6 +57,7 @@ domain_suffix_set:
   - notebooklm.google.com
   - oaistatic.com
   - openart.ai
+  - opencode.ai
   - openrouter.ai
   - perplexity.ai
   - poe.com
